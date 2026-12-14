@@ -2,207 +2,32 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VJVv0Ae9KtK83r56OPtjcyQsR34t5qmDuNQYnMha5bw='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>geotecn.ia | Geotecnia e tecnologia olhando para o futuro</title>
+<title>GEOTECN.IA | Geotecnia e tecnologia olhando para o futuro</title>
 <meta name="description" content="Um espaço aberto para conectar geotecnia, dados e inteligência artificial.">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-<style>
-:root{--fundo:#e6ebe9;--tinta:#10272d;--aterro:#a9573a;--areia:#dfb354;--argila:#7f9a8b;--rocha:#2b414a}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--fundo);color:var(--tinta);font:17px/1.6 Archivo,system-ui,sans-serif}
-.w{max-width:1120px;margin:auto;padding:0 24px}
-a{color:inherit}
-:focus-visible{outline:3px solid #0a6c8f;outline-offset:3px}
-h1,h2,.marca{font-stretch:125%;font-weight:800;letter-spacing:-.015em}
-nav.w{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
-.marca{font-size:20px}
-.topo{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:24px;padding-bottom:80px}
-.topo h2.t{font-size:clamp(30px,3.8vw,48px)}
-.topo p.l{margin:24px 0 32px;max-width:44ch;font-size:19px}
-.btn{display:inline-block;background:var(--tinta);color:#fff;border:0;padding:14px 26px;font:700 17px Archivo,system-ui,sans-serif;text-decoration:none;cursor:pointer;border-radius:4px}
-.furo{display:grid;grid-template-columns:44px 1fr;gap:10px}
-.regua{display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:13px;font-variant-numeric:tabular-nums;border-right:2px solid var(--tinta);padding-right:8px}
-.pilha{display:flex;flex-direction:column}
-.c{border:0;text-align:left;cursor:pointer;font:inherit;padding:18px 20px;min-height:92px;display:flex;flex-direction:column;justify-content:center;color:var(--tinta);width:100%;transition:padding-left .2s}
-.c span{font-size:14px}.c b{font-size:21px;line-height:1.25}
-.c span,.c b{align-self:flex-start;background:inherit;background-image:none;padding:0 6px}
-.c[aria-pressed=true]{padding-left:38px;box-shadow:inset 10px 0 0 var(--tinta)}
-.aterro{background-color:var(--aterro);color:#fff;background-image:linear-gradient(35deg,transparent 47%,#ffffff38 48% 52%,transparent 53%);background-size:19px 23px}
-.areia{background-color:var(--areia);background-image:radial-gradient(#10272d55 1.6px,transparent 2px);background-size:12px 12px}
-.argila{background-color:var(--argila);background-image:repeating-linear-gradient(0deg,transparent 0 11px,#10272d40 11px 13px)}
-.rocha{background-color:var(--rocha);color:#fff;background-image:linear-gradient(45deg,transparent 47%,#ffffff2e 48% 52%,transparent 53%),linear-gradient(-45deg,transparent 47%,#ffffff2e 48% 52%,transparent 53%);background-size:22px 22px}
-.leg{grid-column:2;min-height:96px;padding-top:6px}
-.quem{background:var(--rocha);color:#fff;padding:72px 0}
-h2{font-size:clamp(26px,3.4vw,40px);line-height:1.12}
-dl{margin-top:32px}
-dl div{display:grid;grid-template-columns:240px 1fr;gap:16px;padding:18px 0;border-top:1px solid #ffffff40}
-dt{font-weight:700;font-size:21px}dd{max-width:60ch}
-.part{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-top:80px;padding-bottom:80px}
-.part>div>p{margin-top:16px;max-width:40ch}
-form{display:grid;gap:14px}
-label{font-weight:600;font-size:15px;display:grid;gap:5px}
-input,select,textarea{font:inherit;width:100%;padding:12px;background:#fff;color:var(--tinta);border:1px solid #10272d80;border-radius:4px}
-footer.w{padding-top:24px;padding-bottom:40px;font-size:14px;border-top:1px solid #10272d40}
-.nome{padding-top:8px;padding-bottom:64px}
-.logo{cursor:pointer;line-height:0}
-.logo svg{display:block;width:100%;height:auto;overflow:hidden}
-.logo .letra{animation:sobe .75s cubic-bezier(.22,1,.36,1) var(--d) backwards}
-.logo .ponto{animation:cai .55s cubic-bezier(.34,1.56,.64,1) var(--d) backwards}
-.logo .estrato{opacity:0;animation-name:sobe,some;animation-duration:.75s,1.1s;animation-timing-function:cubic-bezier(.22,1,.36,1),ease-out;animation-delay:var(--d),var(--d);animation-fill-mode:backwards,backwards}
-.logo .ponto.estrato{animation-name:cai,some;animation-duration:.55s,.7s}
-.logo .solo{opacity:0;transform-box:fill-box;transform-origin:left;animation:traco 2.9s cubic-bezier(.22,1,.36,1) backwards}
-.logo.visto *{animation:none!important}
-@keyframes sobe{from{transform:translateY(105%)}}
-@keyframes cai{from{transform:translateY(-105%)}}
-@keyframes some{0%,70%{opacity:1}100%{opacity:0}}
-@keyframes traco{0%{opacity:1;transform:scaleX(0)}28%,80%{opacity:1;transform:scaleX(1)}100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.logo *{animation:none!important}}
-.cena{display:block;width:100%;height:320px;margin-top:18px;cursor:crosshair;border-bottom:6px solid var(--tinta);touch-action:manipulation}
-.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:14px;font-size:15px}
-.ctl p{flex:1;min-width:240px}
-.ctl button{font:600 15px Archivo,system-ui,sans-serif;background:none;color:var(--tinta);border:2px solid var(--tinta);border-radius:4px;padding:8px 14px;cursor:pointer}
-.ctl button:disabled{opacity:.4;cursor:default}
-@media(max-width:820px){.cena{height:250px}}
-@media(max-width:820px){.topo,.part{grid-template-columns:1fr;gap:40px}dl div{grid-template-columns:1fr;gap:4px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.c{transition:none}}
-</style>
+<link rel="canonical" href="https://geotecn.ia.br/">
+<meta property="og:title" content="GEOTECN.IA | Geotecnia e tecnologia olhando para o futuro">
+<meta property="og:description" content="Um espaço aberto para conectar geotecnia, dados e inteligência artificial.">
+<meta property="og:url" content="https://geotecn.ia.br/">
+<meta property="og:image" content="https://geotecn.ia.br/og.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="w" aria-label="Principal"><span></span><a href="#participar">Participar</a></nav>
-<div class="w nome">
-  <h1 class="logo" aria-label="GEOTECN.IA"><svg viewBox="45 0 7988 742" aria-hidden="true" focusable="false"><defs><path id="g0" d="M464 -12Q255 -12 150.0 76.0Q45 164 45 344Q45 462 100.5 541.0Q156 620 261.0 660.0Q366 700 514 700Q602 700 679.5 683.5Q757 667 816.5 634.5Q876 602 909.5 553.0Q943 504 943 439H703Q703 460 689.0 477.0Q675 494 650.0 505.5Q625 517 593.0 523.0Q561 529 525 529Q468 529 425.5 517.5Q383 506 354.5 483.5Q326 461 312.0 429.0Q298 397 298 356V332Q298 273 321.5 234.5Q345 196 392.0 177.5Q439 159 510 159Q561 159 605.0 168.0Q649 177 675.5 195.5Q702 214 702 240V244H493V384H944V0H804L782 76Q742 47 694.0 27.0Q646 7 589.0 -2.5Q532 -12 464 -12Z"/><path id="g1" d="M74 0V688H809V517H322V428H742V266H322V171H817V0Z"/><path id="g2" d="M503.59838274932616 -12Q363.46900269541777 -12 260.2345013477089 31.0Q157 74 101.0 153.5Q45 233 45 343.52697095435684Q45 455 101.0 535.0Q157 615 260.2345013477089 657.5Q363.46900269541777 700 503.59838274932616 700Q646 700 748.5 657.5Q851 615 907.0 535.0Q963 455 963 343.52697095435684Q963 233 907.0 153.5Q851 74 748.5 31.0Q646 -12 503.59838274932616 -12ZM504 159Q551 159 589.0 171.5Q627 184 654.0 207.5Q681 231 695.0 263.08333333333337Q709 295.1666666666667 709 333V357Q709 394.63013698630135 695.0 426.31506849315065Q681 458 654.0 481.0Q627 504 589.0 516.5Q551 529 504 529Q457 529 419.0 516.5Q381 504 354.0 481.0Q327 458 313.0 426.31506849315065Q299 394.63013698630135 299 357V333Q299 295.1666666666667 313.0 263.08333333333337Q327 231 354.0 207.5Q381 184 419.0 171.5Q457 159 504 159Z"/><path id="g3" d="M315 0V499H23V688H854V499H562V0Z"/><path id="g4" d="M74 0V688H809V517H322V428H742V266H322V171H817V0Z"/><path id="g5" d="M487 -12Q338 -12 240.0 28.5Q142 69 93.5 148.0Q45 227 45 344Q45 515 158.0 607.5Q271 700 489 700Q609 700 700.0 662.5Q791 625 842.5 558.5Q894 492 894 405H654Q654 441 633.0 469.0Q612 497 574.0 513.0Q536 529 485 529Q421 529 379.5 506.0Q338 483 318.5 444.0Q299 405 299 357V332Q299 286 318.5 246.5Q338 207 378.0 183.0Q418 159 480 159Q537 159 577.5 174.0Q618 189 639.5 216.0Q661 243 661 279H894Q894 195 845.5 129.0Q797 63 706.0 25.5Q615 -12 487 -12Z"/><path id="g6" d="M74 0V688H289L629 401Q635 396 646.0 386.0Q657 376 669.0 365.0Q681 354 691 345H701Q701 359 701.0 382.5Q701 406 701 428V688H933V0H720L397 271Q376 288 352.5 309.0Q329 330 315 343H306Q306 329 306.0 303.5Q306 278 306 252V0Z"/><path id="g7" d="M60 0V206H321V0Z"/><path id="g8" d="M74 0V688H321V0Z"/><path id="g9" d="M8 0 341 688H613L946 0H681L640 91H303L263 0ZM378 262H565L517 378Q514 386 509.0 399.5Q504 413 498.0 430.0Q492 447 486.5 464.0Q481 481 476 495H469Q463 478 455.0 456.0Q447 434 439.5 413.0Q432 392 426 378Z"/></defs><g class="letra estrato" style="--d:0.55s" fill="#dfb354"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra estrato" style="--d:0.64s" fill="#7f9a8b"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra estrato" style="--d:0.73s" fill="#a9573a"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra" style="--d:0.82s" fill="#10272d"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra estrato" style="--d:0.64s" fill="#dfb354"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra estrato" style="--d:0.73s" fill="#7f9a8b"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra estrato" style="--d:0.82s" fill="#a9573a"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra" style="--d:0.91s" fill="#10272d"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra estrato" style="--d:0.73s" fill="#dfb354"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra estrato" style="--d:0.82s" fill="#7f9a8b"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra estrato" style="--d:0.91s" fill="#a9573a"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra" style="--d:1.00s" fill="#10272d"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra estrato" style="--d:0.82s" fill="#dfb354"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra estrato" style="--d:0.91s" fill="#7f9a8b"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra estrato" style="--d:1.00s" fill="#a9573a"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra" style="--d:1.09s" fill="#10272d"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra estrato" style="--d:0.91s" fill="#dfb354"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra estrato" style="--d:1.00s" fill="#7f9a8b"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra estrato" style="--d:1.09s" fill="#a9573a"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra" style="--d:1.18s" fill="#10272d"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra estrato" style="--d:1.00s" fill="#dfb354"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra estrato" style="--d:1.09s" fill="#7f9a8b"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra estrato" style="--d:1.18s" fill="#a9573a"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra" style="--d:1.27s" fill="#10272d"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra estrato" style="--d:1.09s" fill="#dfb354"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="letra estrato" style="--d:1.18s" fill="#7f9a8b"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="letra estrato" style="--d:1.27s" fill="#a9573a"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="letra" style="--d:1.36s" fill="#10272d"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="ponto estrato" style="--d:2.00s" fill="#dfb354"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="ponto estrato" style="--d:2.09s" fill="#7f9a8b"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="ponto estrato" style="--d:2.18s" fill="#2b414a"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="ponto" style="--d:2.27s" fill="#a9573a"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="letra estrato" style="--d:1.27s" fill="#dfb354"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra estrato" style="--d:1.36s" fill="#7f9a8b"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra estrato" style="--d:1.45s" fill="#2b414a"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra" style="--d:1.54s" fill="#a9573a"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra estrato" style="--d:1.36s" fill="#dfb354"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><g class="letra estrato" style="--d:1.45s" fill="#7f9a8b"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><g class="letra estrato" style="--d:1.54s" fill="#2b414a"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><g class="letra" style="--d:1.63s" fill="#a9573a"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><rect class="solo" x="45" y="726" width="7988" height="16" fill="#10272d"/></svg></h1>
+<nav class="w" aria-label="Principal"><span></span><ul class="menu"><li><a href="index.html" aria-current="page">Início</a></li><li><a href="frentes.html">Frentes</a></li><li><a href="para-quem.html">Para quem</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="cadastro.html">Cadastro</a></li></ul></nav>
+<main>
+<div class="w nome"><h1 class="logo" aria-label="GEOTECN.IA"><svg viewBox="45 0 7988 742" aria-hidden="true" focusable="false"><defs><path id="g0" d="M464 -12Q255 -12 150.0 76.0Q45 164 45 344Q45 462 100.5 541.0Q156 620 261.0 660.0Q366 700 514 700Q602 700 679.5 683.5Q757 667 816.5 634.5Q876 602 909.5 553.0Q943 504 943 439H703Q703 460 689.0 477.0Q675 494 650.0 505.5Q625 517 593.0 523.0Q561 529 525 529Q468 529 425.5 517.5Q383 506 354.5 483.5Q326 461 312.0 429.0Q298 397 298 356V332Q298 273 321.5 234.5Q345 196 392.0 177.5Q439 159 510 159Q561 159 605.0 168.0Q649 177 675.5 195.5Q702 214 702 240V244H493V384H944V0H804L782 76Q742 47 694.0 27.0Q646 7 589.0 -2.5Q532 -12 464 -12Z"/><path id="g1" d="M74 0V688H809V517H322V428H742V266H322V171H817V0Z"/><path id="g2" d="M503.59838274932616 -12Q363.46900269541777 -12 260.2345013477089 31.0Q157 74 101.0 153.5Q45 233 45 343.52697095435684Q45 455 101.0 535.0Q157 615 260.2345013477089 657.5Q363.46900269541777 700 503.59838274932616 700Q646 700 748.5 657.5Q851 615 907.0 535.0Q963 455 963 343.52697095435684Q963 233 907.0 153.5Q851 74 748.5 31.0Q646 -12 503.59838274932616 -12ZM504 159Q551 159 589.0 171.5Q627 184 654.0 207.5Q681 231 695.0 263.08333333333337Q709 295.1666666666667 709 333V357Q709 394.63013698630135 695.0 426.31506849315065Q681 458 654.0 481.0Q627 504 589.0 516.5Q551 529 504 529Q457 529 419.0 516.5Q381 504 354.0 481.0Q327 458 313.0 426.31506849315065Q299 394.63013698630135 299 357V333Q299 295.1666666666667 313.0 263.08333333333337Q327 231 354.0 207.5Q381 184 419.0 171.5Q457 159 504 159Z"/><path id="g3" d="M315 0V499H23V688H854V499H562V0Z"/><path id="g4" d="M74 0V688H809V517H322V428H742V266H322V171H817V0Z"/><path id="g5" d="M487 -12Q338 -12 240.0 28.5Q142 69 93.5 148.0Q45 227 45 344Q45 515 158.0 607.5Q271 700 489 700Q609 700 700.0 662.5Q791 625 842.5 558.5Q894 492 894 405H654Q654 441 633.0 469.0Q612 497 574.0 513.0Q536 529 485 529Q421 529 379.5 506.0Q338 483 318.5 444.0Q299 405 299 357V332Q299 286 318.5 246.5Q338 207 378.0 183.0Q418 159 480 159Q537 159 577.5 174.0Q618 189 639.5 216.0Q661 243 661 279H894Q894 195 845.5 129.0Q797 63 706.0 25.5Q615 -12 487 -12Z"/><path id="g6" d="M74 0V688H289L629 401Q635 396 646.0 386.0Q657 376 669.0 365.0Q681 354 691 345H701Q701 359 701.0 382.5Q701 406 701 428V688H933V0H720L397 271Q376 288 352.5 309.0Q329 330 315 343H306Q306 329 306.0 303.5Q306 278 306 252V0Z"/><path id="g7" d="M60 0V206H321V0Z"/><path id="g8" d="M74 0V688H321V0Z"/><path id="g9" d="M8 0 341 688H613L946 0H681L640 91H303L263 0ZM378 262H565L517 378Q514 386 509.0 399.5Q504 413 498.0 430.0Q492 447 486.5 464.0Q481 481 476 495H469Q463 478 455.0 456.0Q447 434 439.5 413.0Q432 392 426 378Z"/></defs><g class="letra estrato" style="--d:0.55s" fill="#dfb354"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra estrato" style="--d:0.64s" fill="#7f9a8b"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra estrato" style="--d:0.73s" fill="#a9573a"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra" style="--d:0.82s" fill="#10272d"><g transform="translate(0 700) scale(1 -1)"><use href="#g0"/></g></g><g class="letra estrato" style="--d:0.64s" fill="#dfb354"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra estrato" style="--d:0.73s" fill="#7f9a8b"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra estrato" style="--d:0.82s" fill="#a9573a"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra" style="--d:0.91s" fill="#10272d"><g transform="translate(984 700) scale(1 -1)"><use href="#g1"/></g></g><g class="letra estrato" style="--d:0.73s" fill="#dfb354"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra estrato" style="--d:0.82s" fill="#7f9a8b"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra estrato" style="--d:0.91s" fill="#a9573a"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra" style="--d:1.00s" fill="#10272d"><g transform="translate(1816 700) scale(1 -1)"><use href="#g2"/></g></g><g class="letra estrato" style="--d:0.82s" fill="#dfb354"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra estrato" style="--d:0.91s" fill="#7f9a8b"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra estrato" style="--d:1.00s" fill="#a9573a"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra" style="--d:1.09s" fill="#10272d"><g transform="translate(2796 700) scale(1 -1)"><use href="#g3"/></g></g><g class="letra estrato" style="--d:0.91s" fill="#dfb354"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra estrato" style="--d:1.00s" fill="#7f9a8b"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra estrato" style="--d:1.09s" fill="#a9573a"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra" style="--d:1.18s" fill="#10272d"><g transform="translate(3645 700) scale(1 -1)"><use href="#g4"/></g></g><g class="letra estrato" style="--d:1.00s" fill="#dfb354"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra estrato" style="--d:1.09s" fill="#7f9a8b"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra estrato" style="--d:1.18s" fill="#a9573a"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra" style="--d:1.27s" fill="#10272d"><g transform="translate(4477 700) scale(1 -1)"><use href="#g5"/></g></g><g class="letra estrato" style="--d:1.09s" fill="#dfb354"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="letra estrato" style="--d:1.18s" fill="#7f9a8b"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="letra estrato" style="--d:1.27s" fill="#a9573a"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="letra" style="--d:1.36s" fill="#10272d"><g transform="translate(5388 700) scale(1 -1)"><use href="#g6"/></g></g><g class="ponto estrato" style="--d:2.00s" fill="#dfb354"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="ponto estrato" style="--d:2.09s" fill="#7f9a8b"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="ponto estrato" style="--d:2.18s" fill="#2b414a"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="ponto" style="--d:2.27s" fill="#a9573a"><g transform="translate(6367 700) scale(1 -1)"><use href="#g7"/></g></g><g class="letra estrato" style="--d:1.27s" fill="#dfb354"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra estrato" style="--d:1.36s" fill="#7f9a8b"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra estrato" style="--d:1.45s" fill="#2b414a"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra" style="--d:1.54s" fill="#a9573a"><g transform="translate(6720 700) scale(1 -1)"><use href="#g8"/></g></g><g class="letra estrato" style="--d:1.36s" fill="#dfb354"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><g class="letra estrato" style="--d:1.45s" fill="#7f9a8b"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><g class="letra estrato" style="--d:1.54s" fill="#2b414a"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><g class="letra" style="--d:1.63s" fill="#a9573a"><g transform="translate(7087 700) scale(1 -1)"><use href="#g9"/></g></g><rect class="solo" x="45" y="726" width="7988" height="16" fill="#10272d"/></svg></h1>
   <canvas class="cena" id="cena" role="img" aria-label="Animação: sondagens perfuram o terreno e as camadas entre elas são estimadas. Cada nova sondagem reduz a incerteza."></canvas>
   <div class="ctl"><p id="leitura" aria-live="polite">Toque no terreno para fazer uma sondagem.</p><button type="button" id="mais">Nova sondagem</button><button type="button" id="zera">Recomeçar</button></div>
   <p style="font-size:13px;margin-top:8px">Ilustração com dados fictícios. A faixa clara entre as camadas mostra onde a estimativa é incerta.</p>
 </div>
-<header class="w topo">
-  <div>
-    <h2 class="t">O solo tem história. O futuro se constrói sobre ela.</h2>
-    <p class="l">Um espaço aberto para a geotecnia encontrar sensores, dados e inteligência artificial, a serviço de obras mais seguras.</p>
-    <a class="btn" href="#participar">Quero me cadastrar</a>
-  </div>
-  <div class="furo" role="group" aria-label="Frentes de trabalho em um perfil de sondagem">
-    <div class="regua" aria-hidden="true"><span>0 m</span><span>3 m</span><span>6 m</span><span>9 m</span><span>12 m</span></div>
-    <div class="pilha"><button type="button" class="c aterro" aria-pressed="true" data-i="0"><span>Campo</span><b>Investigação digital</b></button><button type="button" class="c areia" aria-pressed="false" data-i="1"><span>Sensores</span><b>Instrumentação e IoT</b></button><button type="button" class="c argila" aria-pressed="false" data-i="2"><span>Modelos</span><b>Modelagem e BIM</b></button><button type="button" class="c rocha" aria-pressed="false" data-i="3"><span>Futuro</span><b>Inteligência artificial</b></button></div>
-    <div class="leg" aria-live="polite"><p data-i="0">Sondagens e ensaios registrados em formato digital, com levantamento por drones, para que o dado já nasça organizado.</p><p data-i="1" hidden>Piezômetros, inclinômetros e marcos conectados acompanhando encostas, fundações, aterros e barragens.</p><p data-i="2" hidden>Modelos geológico-geotécnicos em três dimensões, integrados ao projeto e atualizados pela obra.</p><p data-i="3" hidden>Apoio à interpretação dos dados e à identificação de tendências de risco. A decisão continua com o responsável técnico.</p></div>
-  </div>
-</header>
-<section class="quem"><div class="w"><h2>Para quem move a área</h2><dl><div><dt>Profissionais</dt><dd>Compartilhar experiências de campo e conhecer novas ferramentas.</dd></div><div><dt>Empresas</dt><dd>Apresentar soluções em equipamentos, software e serviços.</dd></div><div><dt>Pesquisadores</dt><dd>Levar estudos da universidade até quem está na obra.</dd></div><div><dt>Estudantes</dt><dd>Aprender cedo como a tecnologia está mudando a profissão.</dd></div></dl></div></section>
-<section class="w part" id="participar">
-  <div><h2>Estamos começando. Venha construir junto.</h2><p>Faça seu cadastro e conte o que gostaria de encontrar aqui.</p></div>
-  <form id="f" action="https://api.web3forms.com/submit" method="POST">
-    <input type="hidden" name="access_key" value="dd7aa8c8-cc54-4ed7-a432-52edd354c91b">
-    <input type="hidden" name="subject" value="Novo cadastro em geotecn.ia.br">
-    <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
-    <label>Nome<input name="name" required maxlength="100" autocomplete="name"></label>
-    <label>Seu e-mail<input type="email" name="email" required maxlength="150" autocomplete="email"></label>
-    <label>Perfil<select name="perfil"><option>Profissional</option><option>Empresa</option><option>Pesquisador</option><option>Estudante</option></select></label>
-    <label>Mensagem (opcional)<textarea name="message" rows="4" maxlength="2000"></textarea></label>
-    <p style="font-size:14px">Ao enviar, você autoriza o uso destes dados somente para contato sobre o geotecn.ia.br. O envio é processado pelo serviço Web3Forms.</p>
-    <button class="btn" type="submit">Cadastrar</button>
-    <p id="status" role="status"></p>
-  </form>
-</section>
-<footer class="w">geotecn.ia.br, geotecnia e tecnologia, <span id="ano">2026</span></footer>
-<script>
-document.getElementById('ano').textContent=new Date().getFullYear();
-document.querySelectorAll('.c').forEach(function(b){b.addEventListener('click',function(){
-  document.querySelectorAll('.c').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-  document.querySelectorAll('.leg p').forEach(function(p){p.hidden=p.dataset.i!==b.dataset.i});
-})});
-document.getElementById('f').addEventListener('submit',async function(e){
-  e.preventDefault();
-  var f=this,st=document.getElementById('status'),bt=f.querySelector('button');
-  bt.disabled=true;st.textContent='Enviando...';
-  try{
-    var r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
-    var j=await r.json();
-    if(!j.success)throw new Error();
-    f.reset();st.textContent='Cadastro recebido. Obrigado!';
-  }catch(x){st.textContent='Não foi possível enviar agora. Tente novamente mais tarde.';}
-  bt.disabled=false;
-});
-
-(function(){
-var c=document.getElementById('cena'),g=c.getContext('2d'),txt=document.getElementById('leitura'),mais=document.getElementById('mais');
-var calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var COR=['#a9573a','#dfb354','#7f9a8b','#2b414a'],W,H,furos=[],rodando=false;
-var reais=[function(x){return .24+.07*Math.sin(x*7.1)+.03*Math.sin(x*19)},function(x){return .48+.09*Math.sin(x*4.3+2)+.03*Math.sin(x*15)},function(x){return .73+.07*Math.sin(x*6+4)+.02*Math.sin(x*23)}];
-function estima(k,x){
-  var f=furos.slice().sort(function(a,b){return a.x-b.x});
-  if(x<=f[0].x)return reais[k](f[0].x);
-  for(var i=1;i<f.length;i++)if(x<=f[i].x){var a=f[i-1],b=f[i],t=(x-a.x)/(b.x-a.x||1);t=t*t*(3-2*t);return reais[k](a.x)*(1-t)+reais[k](b.x)*t}
-  return reais[k](f[f.length-1].x);
-}
-function dist(x){return Math.min.apply(null,furos.map(function(f){return Math.abs(f.x-x)}))}
-function desenha(agora){
-  g.clearRect(0,0,W,H);
-  var prontos=furos.filter(function(f){return prog(f,agora)>=1}),vivo=false;
-  var todos=furos;
-  if(prontos.length>1){
-    var ult=Math.max.apply(null,prontos.map(function(f){return f.t0})),a=calmo?1:Math.min(1,Math.max(0,(agora-ult-1100)/900));
-    if(a<1)vivo=true;
-    furos=prontos;
-    var xs=prontos.map(function(f){return f.x}),ini=Math.min.apply(null,xs),fim=Math.max.apply(null,xs);
-    var vai=prontos.length===2?ini+(fim-ini)*a:fim;
-    for(var k=0;k<4;k++){
-      g.beginPath();
-      for(var p=ini*W;p<=vai*W;p+=4){var y=k?estima(k-1,p/W)*H:0;g.lineTo(p,y)}
-      for(p=vai*W;p>=ini*W;p-=4){g.lineTo(p,k<3?estima(k,p/W)*H:H)}
-      g.globalAlpha=.55;g.fillStyle=COR[k];g.fill();
-    }
-    g.globalAlpha=1;
-    for(k=0;k<3;k++){
-      g.beginPath();
-      for(p=ini*W;p<=vai*W;p+=4){var x=p/W;g.lineTo(p,estima(k,x)*H-dist(x)*H*.3)}
-      for(p=vai*W;p>=ini*W;p-=4){x=p/W;g.lineTo(p,estima(k,x)*H+dist(x)*H*.3)}
-      g.fillStyle='rgba(255,255,255,.55)';g.fill();
-      g.beginPath();for(p=ini*W;p<=vai*W;p+=4)g.lineTo(p,estima(k,p/W)*H);
-      g.setLineDash([7,6]);g.lineWidth=2;g.strokeStyle='#10272d';g.stroke();g.setLineDash([]);
-    }
-  }
-  furos=todos;
-  furos.forEach(function(f){
-    var q=prog(f,agora);if(q<1)vivo=true;
-    var x=f.x*W,fundo=q*H,topo=0;
-    for(var k=0;k<4;k++){var base=k<3?reais[k](f.x)*H:H;if(fundo>topo){g.fillStyle=COR[k];g.fillRect(x-9,topo,18,Math.min(base,fundo)-topo)}topo=base}
-    if(q<=0)return;g.lineWidth=2;g.strokeStyle='#10272d';g.strokeRect(x-9,0,18,fundo);
-    if(q>0&&q<1){g.fillStyle='#10272d';g.beginPath();g.moveTo(x-9,fundo);g.lineTo(x+9,fundo);g.lineTo(x,fundo+13);g.fill()}
-  });
-  if(vivo)requestAnimationFrame(desenha);else rodando=false;
-}
-function prog(f,t){return calmo?1:Math.min(1,Math.max(0,(t-f.t0)/1100))}
-function roda(){if(!rodando){rodando=true;requestAnimationFrame(desenha)}}
-function conta(){
-  var m=0;for(var x=0;x<=1;x+=.01)m=Math.max(m,dist(x));
-  txt.textContent=furos.length+' sondagens. Maior trecho sem informação: '+Math.round(m*100)+'% da largura.';
-  mais.disabled=furos.length>=9;
-}
-function fura(x,atraso){
-  x=Math.min(.97,Math.max(.03,x));
-  if(furos.length>=9||furos.some(function(f){return Math.abs(f.x-x)<.04}))return;
-  furos.push({x:x,t0:performance.now()+(atraso||0)});roda();
-}
-function inicia(){furos=[];var e=espera;espera=0;fura(.08,e+200);fura(.92,e+900);fura(.55,e+2600);conta()}
-function mede(){var d=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0);roda()}
-c.addEventListener('click',function(e){var r=c.getBoundingClientRect();fura((e.clientX-r.left)/r.width);conta()});
-mais.addEventListener('click',function(){
-  var melhor=.5,m=0;for(var x=.03;x<=.97;x+=.01)if(dist(x)>m){m=dist(x);melhor=x}
-  fura(melhor);conta();
-});
-document.getElementById('zera').addEventListener('click',inicia);
-var logo=document.querySelector('.logo'),visto=false;
-try{visto=!!sessionStorage.getItem('intro');sessionStorage.setItem('intro','1')}catch(e){}
-if(visto)logo.classList.add('visto');
-var espera=visto||calmo?0:2200;
-logo.addEventListener('click',function(){logo.classList.add('visto');void logo.offsetWidth;logo.classList.remove('visto')});
-addEventListener('resize',mede);
-mede();inicia();
-})();
-</script>
+<div class="w abre"><h2>O solo tem história. O futuro se constrói sobre ela.</h2><p>Um espaço aberto para a geotecnia encontrar sensores, dados e inteligência artificial, a serviço de obras mais seguras.</p><a class="btn" href="cadastro.html">Quero me cadastrar</a></div>
+<div class="w lista abre"><a href="frentes.html"><b>Investigação digital</b><span>Sondagens, ensaios e levantamentos registrados já em formato digital.</span></a><a href="frentes.html"><b>Instrumentação e IoT</b><span>Sensores acompanhando encostas, fundações, aterros e barragens.</span></a><a href="frentes.html"><b>Modelagem e BIM</b><span>Modelos do subsolo integrados ao projeto da obra.</span></a><a href="frentes.html"><b>Inteligência artificial</b><span>Apoio à leitura dos dados, com decisão do responsável técnico.</span></a></div>
+</main>
+<footer class="w"><span>geotecn.ia.br, geotecnia e tecnologia, <span id="ano">2026</span></span><a href="privacidade.html">Privacidade</a></footer>
+<script src="site.js"></script>
 </body>
 </html>
