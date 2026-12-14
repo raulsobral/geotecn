@@ -13,5 +13,7 @@ d.addEventListener('close',function(){para();d.remove();var z=document.getElemen
 entra.addEventListener('click',sai);fica.addEventListener('click',function(){para();entra.focus()});
 ['wheel','touchstart','pointerdown'].forEach(function(t){d.addEventListener(t,function(e){if(e.target!==entra)para()},{passive:true})});
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var area=d.querySelector('.in');
+if(area.scrollHeight>area.clientHeight+2)return;
 espera=setTimeout(function(){fica.hidden=false;function m(){conta.textContent='Entrando no site em '+n+' s';if(n--<=0)sai()}m();rel=setInterval(m,1000)},9500);
 })();

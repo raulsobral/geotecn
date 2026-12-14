@@ -106,3 +106,9 @@ footer.w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @keyframes ab-onda{from{opacity:.9;transform:scale(.3)}to{opacity:0;transform:scale(1.2)}}
 @media(max-width:1000px){#ab ol{grid-template-columns:1fr;max-width:520px}#ab li{display:grid;grid-template-columns:52px 110px 1fr;align-items:center;text-align:left}}
 @media(prefers-reduced-motion:reduce){#ab *{animation:none!important}}
+/* área de toque */
+.menu a{display:inline-block;padding:10px 0 8px}
+.ctl button{min-height:44px}
+footer a{display:inline-block;padding:11px 0}
+/* abertura em duas colunas: celular deitado e tablet */
+@media(min-width:700px) and (max-width:1000px){#ab ol{grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;max-width:960px;column-gap:24px}}
