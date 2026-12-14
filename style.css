@@ -112,3 +112,24 @@ footer.w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 footer a{display:inline-block;padding:11px 0}
 /* abertura em duas colunas: celular deitado e tablet */
 @media(min-width:700px) and (max-width:1000px){#ab ol{grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;max-width:960px;column-gap:24px}}
+
+/* letras em metamorfose */
+#letras{padding-bottom:72px}
+#letras h2{font-size:clamp(24px,3vw,36px);line-height:1.15}
+#letras .mt-dica{margin:8px 0 20px}
+#mt-nome{width:100%;display:block;overflow:visible}
+#mt-nome .l{cursor:pointer;outline:none}
+#mt-nome .l path{transition:opacity .3s}#mt-nome .l:not([aria-pressed=true]) path{opacity:.3}
+#mt-nome .l:focus-visible rect{stroke:#0a6c8f;stroke-width:14}
+.mt-painel{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;margin-top:20px}
+#mt-arte{width:100%;background:#fff;border-radius:6px}
+#letras h3{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin-bottom:8px}
+#letras button{font:600 15px Archivo,system-ui,sans-serif;background:none;color:var(--tinta);border:2px solid var(--tinta);border-radius:4px;padding:10px 14px;min-height:44px;margin:16px 8px 0 0;cursor:pointer}
+#letras .mt-nota{font-size:13px;margin-top:14px}
+#mt-arte .d{stroke-dasharray:1;animation:ab-traco .7s cubic-bezier(.22,1,.36,1) var(--t) backwards}
+#mt-arte .p,#mt-arte .t{animation:ab-some .45s ease-out var(--t) backwards}
+#mt-arte .e{transform-box:fill-box;transform-origin:left;animation:ab-abre .6s cubic-bezier(.22,1,.36,1) var(--t) backwards}
+#mt-arte .g{animation:ab-golpe .6s cubic-bezier(.55,0,1,.45) .15s backwards}
+#mt-arte .o{opacity:0;transform-box:fill-box;transform-origin:center;animation:ab-onda 1.4s ease-out var(--t) 2}
+@media(max-width:700px){.mt-painel{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#mt-arte *{animation:none!important}}
