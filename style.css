@@ -79,3 +79,30 @@ nav.w{flex-wrap:wrap;gap:12px}
 .quem .btn{margin-top:32px}
 footer.w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(max-width:820px){.lista a{grid-template-columns:1fr;gap:4px}}
+
+#ab{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--fundo);color:var(--tinta)}
+#ab[open]{display:flex;flex-direction:column}
+#ab .in{flex:1;overflow:auto;padding:24px 16px;display:flex;flex-direction:column}
+#ab h2{font-size:clamp(20px,2.6vw,30px);text-align:center;margin:auto 0 24px}
+#ab ol{list-style:none;padding:0;margin:0 auto;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;width:100%;max-width:1400px}
+#ab li{display:flex;flex-direction:column;gap:10px;text-align:center;animation:ab-sobe .6s cubic-bezier(.22,1,.36,1) var(--b) backwards}
+#ab .cx{display:flex;justify-content:center}#ab .gl{display:block;height:auto}
+#ab .ds{width:100%;background:#fff;border-radius:4px}
+#ab li b{display:block;font-size:14px;line-height:1.25;margin-bottom:4px}#ab li span{display:block;font-size:13px;line-height:1.4}
+#ab .nota{font-size:12px;text-align:center;margin:24px 0 auto}
+#ab .barra{display:flex;gap:12px;align-items:center;justify-content:flex-end;padding:12px 16px;border-top:1px solid #10272d40}
+#ab .barra p{margin-right:auto;font-size:14px}
+#ab #ab-fica{font:600 15px Archivo,system-ui,sans-serif;background:none;border:2px solid var(--tinta);color:var(--tinta);border-radius:4px;padding:10px 14px;cursor:pointer}
+#ab .d{stroke-dasharray:1;animation:ab-traco .7s cubic-bezier(.22,1,.36,1) calc(var(--b) + var(--t)) backwards}
+#ab .p,#ab .t{animation:ab-some .45s ease-out calc(var(--b) + var(--t)) backwards}
+#ab .e{transform-box:fill-box;transform-origin:left;animation:ab-abre .6s cubic-bezier(.22,1,.36,1) calc(var(--b) + var(--t)) backwards}
+#ab .g{animation:ab-golpe .6s cubic-bezier(.55,0,1,.45) calc(var(--b) + .15s) backwards}
+#ab .o{opacity:0;transform-box:fill-box;transform-origin:center;animation:ab-onda 1.4s ease-out calc(var(--b) + var(--t)) 2}
+@keyframes ab-sobe{from{opacity:0;transform:translateY(30px)}}
+@keyframes ab-traco{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}}
+@keyframes ab-some{from{opacity:0}}
+@keyframes ab-abre{from{transform:scaleX(0)}}
+@keyframes ab-golpe{from{transform:translateY(-60px)}}
+@keyframes ab-onda{from{opacity:.9;transform:scale(.3)}to{opacity:0;transform:scale(1.2)}}
+@media(max-width:1000px){#ab ol{grid-template-columns:1fr;max-width:520px}#ab li{display:grid;grid-template-columns:52px 110px 1fr;align-items:center;text-align:left}}
+@media(prefers-reduced-motion:reduce){#ab *{animation:none!important}}
